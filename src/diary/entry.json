@@ -1,0 +1,12 @@
+{"card":{"log_id":"example_entry","states":[{"state_id":0,"div":{
+ "type":"container","orientation":"vertical","width":{"type":"match_parent"},"height":{"type":"wrap_content"},
+ "background":[{"type":"solid","color":"@{jd_surface}"}],"border":{"corner_radius":12},
+ "paddings":{"left":12,"right":12,"top":10,"bottom":10},"margins":{"left":10,"right":10,"bottom":6},
+ "items":[
+  {"type":"text","text":"@{jd_entry_text}","text_color":"@{jd_on_surface}","font_size":"@{jd_body_font_sp}","font_size_unit":"sp","width":{"type":"match_parent"},"height":{"type":"wrap_content"}},
+  {"type":"container","orientation":"horizontal","width":{"type":"match_parent"},"height":{"type":"wrap_content"},"items":[
+   {"type":"text","text":"@{jd_entry_time}","text_color":"@{jd_primary}","font_size":"@{jd_label_sp}","font_size_unit":"sp","width":{"type":"fixed","value":76},"height":{"type":"wrap_content"}},
+   {"type":"text","text":"@{jd_entry_status}","text_color":"@{jd_status_color}","font_size":"@{jd_label_sp}","font_size_unit":"sp","width":{"type":"match_parent"},"height":{"type":"wrap_content"},"text_alignment_horizontal":"right"}
+  ]}
+ ]
+}}]}}

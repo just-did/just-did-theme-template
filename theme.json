@@ -1,0 +1,13 @@
+{
+  "metadataVersion": 1,
+  "id": "example.simple",
+  "name": "简洁示例主题",
+  "author": "Your Name",
+  "description": "一个无图片的动态首页和日报模板起点，请替换为自己的主题信息。",
+  "version": 1,
+  "displayVersion": "1.0.0",
+  "minAppVersionCode": 8,
+  "requiredCapabilities": [
+    "diary.dynamic.v1"
+  ]
+}

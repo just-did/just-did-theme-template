@@ -1,0 +1,9 @@
+{"card":{"log_id":"example_home","states":[{"state_id":0,"div":{
+ "type":"container","orientation":"vertical","width":{"type":"match_parent"},"height":{"type":"match_parent"},
+ "background":[{"type":"solid","color":"@{jd_background}"}],
+ "items":[
+  {"type":"custom","custom_type":"justdid.topbar","width":{"type":"match_parent"},"height":{"type":"wrap_content"}},
+  {"type":"custom","custom_type":"justdid.feed","width":{"type":"match_parent"},"height":{"type":"match_parent"}},
+  {"type":"custom","custom_type":"justdid.composer","width":{"type":"match_parent"},"height":{"type":"wrap_content"}}
+ ]
+}}]}}

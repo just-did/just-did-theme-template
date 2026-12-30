@@ -1,0 +1,30 @@
+{
+  "color": {
+    "$type":"color",
+    "light":{
+      "background":{"$value":{"colorSpace":"srgb","components":[0.96,0.97,0.99],"alpha":1}},
+      "onBackground":{"$value":{"colorSpace":"srgb","components":[0.1,0.15,0.2],"alpha":1}},
+      "surface":{"$value":{"colorSpace":"srgb","components":[1,1,1],"alpha":1}},
+      "onSurface":{"$value":{"colorSpace":"srgb","components":[0.1,0.15,0.2],"alpha":1}},
+      "primary":{"$value":{"colorSpace":"srgb","components":[0.1,0.3,0.5],"alpha":1}},
+      "onPrimary":{"$value":{"colorSpace":"srgb","components":[1,1,1],"alpha":1}},
+      "error":{"$value":{"colorSpace":"srgb","components":[0.68,0.12,0.1],"alpha":1}},
+      "onError":{"$value":{"colorSpace":"srgb","components":[1,1,1],"alpha":1}}
+    },
+    "dark":{
+      "background":{"$value":{"colorSpace":"srgb","components":[0.06,0.10,0.14],"alpha":1}},
+      "onBackground":{"$value":{"colorSpace":"srgb","components":[0.9,0.93,0.97],"alpha":1}},
+      "surface":{"$value":{"colorSpace":"srgb","components":[0.1,0.15,0.2],"alpha":1}},
+      "onSurface":{"$value":{"colorSpace":"srgb","components":[0.9,0.93,0.97],"alpha":1}},
+      "primary":{"$value":{"colorSpace":"srgb","components":[0.72,0.86,1],"alpha":1}},
+      "onPrimary":{"$value":{"colorSpace":"srgb","components":[0.08,0.18,0.3],"alpha":1}},
+      "error":{"$value":{"colorSpace":"srgb","components":[0.96,0.7,0.67],"alpha":1}},
+      "onError":{"$value":{"colorSpace":"srgb","components":[0.36,0.05,0.04],"alpha":1}}
+    }
+  },
+  "typography":{"bodyMedium":{"$type":"typography","$value":{
+    "fontFamily":"sans-serif","fontSize":{"value":16,"unit":"px"},"fontWeight":400,
+    "letterSpacing":{"value":0,"unit":"px"},"lineHeight":1.5
+  }}},
+  "shape":{"medium":{"$type":"dimension","$value":{"value":12,"unit":"px"}}}
+}

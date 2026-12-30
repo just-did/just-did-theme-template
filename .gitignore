@@ -1,0 +1,15 @@
+dist/
+*.jdtheme
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+manifest.json
+manifest.sig
